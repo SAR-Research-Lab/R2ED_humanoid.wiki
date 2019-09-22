@@ -1,0 +1,20 @@
+Note: These Instructions are made for Ubuntu 16.04 with **ROS Kinetic ALREADY INSTALLED** (install ros-kinetic-desktop-full to get simulation and rviz tools)
+# Installation
+`sudo apt-get update`
+```
+sudo apt-get install -y git ros-kinetic-libntcan ros-kinetic-libpcan       \
+        ros-kinetic-controller-manager ros-kinetic-controller-manager-msgs \
+        ros-kinetic-joint-limits-interface ros-kinetic-cob-srvs            \
+        ros-kinetic-cob-control-mode-adapter ros-kinetic-cob-dashboard     \
+        ros-kinetic-cob-command-gui libmuparser-dev python-rosinstall     \
+        python-wstool ros-kinetic-gazebo-ros-pkgs ros-kinetic-gazebo-ros-control
+```
+`cd ~/catkin_ws`
+`rosdep install --from-paths src --ignore-src --rosdistro kinetic -y`
+`catkin_make`
+
+# Simulation Installation Extra Steps
+Update your Gazebo Version. (http://gazebosim.org/tutorials?cat=install&tut=install_ubuntu&ver=7.0#Alternativeinstallation:step-by-step)
+`cd ~/catkin_ws`
+`source devel/setup.bash`
+`roslaunch grasping_sim one_arm_joint_control.launch`
