@@ -6,7 +6,7 @@ $ sudo apt-get install -y git ros-kinetic-libntcan ros-kinetic-libpcan       \
         ros-kinetic-controller-manager ros-kinetic-controller-manager-msgs \
         ros-kinetic-joint-limits-interface ros-kinetic-cob-srvs            \
         ros-kinetic-cob-control-mode-adapter ros-kinetic-cob-dashboard     \
-        ros-kinetic-cob-command-gui libmuparser-dev python-rosinstall     \
+        ros-kinetic-cob-command-gui libmuparser-dev python-rosinstall openjdk-8-jdk     \
         python-wstool ros-kinetic-gazebo-ros-pkgs ros-kinetic-gazebo-ros-control
 $ cd ~/catkin_ws
 $ rosdep install --from-paths src --ignore-src --rosdistro kinetic -y
