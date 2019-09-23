@@ -8,8 +8,9 @@ Apply here: https://www.jetbrains.com/shop/eform/students and **use your univers
 
 ## USAGE
 ```
-$ cd ~/catkin_ws/src/humaniod/hatchery
-$ ./gradlew runIde -Project="/home/${USER}/catkin_ws"
+$ echo "alias roside=\"cd /home/${USER}/catkin_ws/src/humanoid/hatchery; ./gradlew runIde -Project='/home/${USER}/catkin_ws'; cd -\"" >> ~/.bash_aliases
+$ source ~/.bashrc
+$ roside
 ```
 
 ## First time setup
