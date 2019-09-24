@@ -10,7 +10,6 @@ $ sudo apt-get install -y git ros-kinetic-libntcan ros-kinetic-libpcan       \
         ros-kinetic-cob-control-mode-adapter ros-kinetic-cob-dashboard     \
         ros-kinetic-cob-command-gui libmuparser-dev python-rosinstall openjdk-8-jdk     \
         python-wstool ros-kinetic-gazebo-ros-pkgs ros-kinetic-gazebo-ros-control
-$ cd ~/catkin_ws/src
 $ wstool init .
 $ wstool merge https://raw.github.com/ros-planning/moveit_docs/kinetic-devel/moveit.rosinstall
 $ wstool update
