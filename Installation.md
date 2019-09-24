@@ -1,6 +1,7 @@
 Note: These Instructions are made for Ubuntu 16.04 with **ROS Kinetic ALREADY INSTALLED** (install ros-kinetic-desktop-full to get simulation and rviz tools)
 # Installation
 ```
+$ cd ~/catkin_ws/src
 $ git clone --recurse-submodules -j8 https://github.com/SAR-Research-Lab/humanoid
 $ sudo apt-get update
 $ sudo apt-get install -y git ros-kinetic-libntcan ros-kinetic-libpcan       \
