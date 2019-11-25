@@ -13,7 +13,7 @@ $ sudo ifconfig can0 txqueuelen 20
 ```
 cd ~/catkin_ws
 source devel/setup.bash
-roslaunch schunk_lwa4d_svh robot.launch
+roslaunch schunk_lwa4p_svh robot.launch
 ```
 The last command should persist in your terminal. If it has an error, you have issues with your installation
 
