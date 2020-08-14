@@ -1,2 +1,2 @@
 The humanoid robot consists of a torso body with arms, hands, head, and a mobile platform. The German company Schunk makes the arms and hands and the mobile platform is a Ridgeback from Clearpath. The head can have a camera installed in the visor and the Ridgeback has a laser scanner. The robot can be simulated in Gazebo and Rviz.
-=== LWA 4P 6 DOF Arm ===
+### LWA 4P 6 DOF Arm
