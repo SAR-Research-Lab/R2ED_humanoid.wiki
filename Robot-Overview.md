@@ -1,0 +1,1 @@
+The humanoid robot consists of a torso with arms, hands, head, and a mobile platform. The German company Schunk makes the arms and hands and the mobile platform is a Ridgeback from Clearpath.
