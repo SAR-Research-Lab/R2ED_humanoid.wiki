@@ -4,7 +4,7 @@ Both arms are the [Schunk LWA 4P](https://www.roscomponents.com/en/robotic-arms/
 ### SDH Hands
 The three digit hand is the [Schunk SDH](https://schunk.com/nl_en/gripping-systems/series/sdh/).
 ### Ridgeback Mobile Platform
-The [Clearpath Ridgeback](http://www.clearpathrobotics.com/assets/guides/kinetic/ridgeback/index.html) is a mecanum wheel platform equipped with a front facing lidar.
+The [Clearpath Ridgeback](http://www.clearpathrobotics.com/assets/guides/kinetic/ridgeback/index.html) is an omnidirectional platform equipped with a front facing lidar.
 ### Backlift
 The humanoid body is mounted on a adjustable backlift.
 ### Neck 
