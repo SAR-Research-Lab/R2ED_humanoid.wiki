@@ -7,6 +7,8 @@ The three digit hand is the [Schunk SDH](https://schunk.com/nl_en/gripping-syste
 The [Clearpath Ridgeback](http://www.clearpathrobotics.com/assets/guides/kinetic/ridgeback/index.html) is a mecanum wheel platform equipped with a front facing lidar.
 ### Backlift
 The humanoid body is mounted on a adjustable backlift.
-### The neck joint is vertically adjustable.
-### The visor opening in the head can hold a camera.
+### Neck 
+The neck joint is vertically adjustable.
+### Head Camera
+The visor opening in the head can hold a camera.
 
