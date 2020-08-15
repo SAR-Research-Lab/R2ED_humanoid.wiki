@@ -6,7 +6,7 @@ The three digit hand is the [Schunk SDH](https://schunk.com/nl_en/gripping-syste
 ### Ridgeback Mobile Platform
 The [Clearpath Ridgeback](http://www.clearpathrobotics.com/assets/guides/kinetic/ridgeback/index.html) is an omnidirectional platform equipped with a front facing lidar.
 ### Backlift
-The humanoid body is mounted on a adjustable backlift which is connected to the top platform for the Ridgeback allowing for height adjustment.
+The humanoid body is mounted on a adjustable backlift which is connected to the top of the Ridgeback allowing for height adjustment.
 ### Neck 
 The neck joint is vertically adjustable.
 ### Head Camera
