@@ -10,5 +10,5 @@ The humanoid body is mounted on a adjustable backlift which is connected to the 
 ### Neck 
 The neck joint is vertically adjustable.
 ### Head Camera
-The visor opening in the head can hold a camera.
+The visor opening in the head can hold a camera such as a RGB or Kinetic camera for depth preception.
 
