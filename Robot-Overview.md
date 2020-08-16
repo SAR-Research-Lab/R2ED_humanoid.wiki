@@ -3,7 +3,7 @@ The humanoid robot consists of a body torso with arms, hands, head, and a mobile
 Both arms are the [Schunk LWA 4P](https://www.roscomponents.com/en/robotic-arms/119-lwa-4p.html) models which use a CAN USB card for connectivity.
 [[/images/Schunk-LWA4P.png|right|100px]]
 ### Hands
-There are two types of hands for the humanoid: five digit SVH, and three digit SDH. The [Schunk SVH](https://robots.ros.org/schunk-svh/) is a five digit hand that mimics a human hand however it is complex to use. The three digit hand is the [Schunk SDH](https://schunk.com/nl_en/gripping-systems/series/sdh/) and consists of two fingers and one thumb.
+There are two types of hands for the humanoid: five digit SVH, and three digit SDH. The [Schunk SVH](https://robots.ros.org/schunk-svh/) is a five digit hand that mimics a human hand however it is complex to use. The three digit hand is the [Schunk SDH](https://schunk.com/nl_en/gripping-systems/series/sdh/) and consists of two fingers and one thumb. The three digits are similar.
 [[/images/Schunk-SVH.jpg|right|100px]]
 [[/images/Schunk-SDH.jpg|right|100px]]
 ### Ridgeback Mobile Platform
