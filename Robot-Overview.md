@@ -1,10 +1,14 @@
 The humanoid robot consists of a body torso with arms, hands, head, and a mobile platform. The German company Schunk makes the arms and hands and the mobile platform is a Ridgeback from Clearpath. The head can have a camera installed in the visor and the Ridgeback has a laser scanner. The robot can be simulated in Gazebo and Rviz.
 ### LWA 4P 6 DOF Arm
 Both arms are the [Schunk LWA 4P](https://www.roscomponents.com/en/robotic-arms/119-lwa-4p.html) models which use a CAN USB card for connectivity.
+[[/images/Schunk-LWA4P.png|right|100px]]
 ### Hands
-There are two types of hands for the humanoid: five digit SVH, and three digit SDH. The [Schunk SVH](https://robots.ros.org/schunk-svh/) is a five digit hand that mimics a human hand however it is complex to use. The three digit hand is the [Schunk SDH](https://schunk.com/nl_en/gripping-systems/series/sdh/) and consists of two fingers and one thumb.
+There are two types of hands for the humanoid: five digit SVH, and three digit SDH. The [Schunk SVH](https://robots.ros.org/schunk-svh/) is a five digit hand that mimics a human hand however it is complex to use. The three digit hand is the [Schunk SDH](https://schunk.com/nl_en/gripping-systems/series/sdh/) and consists of two fingers and one thumb. The three digits are similar.
+[[/images/Schunk-SVH.jpg|right|100px]]
+[[/images/Schunk-SDH.jpg|right|100px]]
 ### Ridgeback Mobile Platform
 The [Clearpath Ridgeback](http://www.clearpathrobotics.com/assets/guides/kinetic/ridgeback/index.html) is an omnidirectional platform equipped with a front facing lidar.
+[[/images/Ridgeback.jpeg|right|100px]]
 ### Backlift
 The humanoid body is mounted on a adjustable backlift which is connected to the top of the Ridgeback allowing for height adjustment.
 ### Neck 
