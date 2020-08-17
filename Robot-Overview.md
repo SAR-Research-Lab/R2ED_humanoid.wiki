@@ -15,4 +15,8 @@ The humanoid body is mounted on a adjustable backlift which is connected to the 
 The neck joint is vertically adjustable.
 ### Head Camera
 The visor opening in the head can hold a camera such as a RGB or Kinetic camera for depth preception.
-
+### Transform Frame Tree
+The fully formed Humanoid involves a large amount of joints. To gain a better understanding of how the Humanoid robot is constructed download the [TF frame tree(1.4MB)](https://github.com/SAR-Research-Lab/humanoid/wiki/images/Humanoid-TF-FrameTree.png)
+<a href="https://github.com/SAR-Research-Lab/humanoid/wiki/images/Humanoid-TF-FrameTree.png">
+<img src="https://github.com/SAR-Research-Lab/humanoid/wiki/images/Humanoid-FrameTree-Thumbnail.jpg" width="100"/>
+</a>
