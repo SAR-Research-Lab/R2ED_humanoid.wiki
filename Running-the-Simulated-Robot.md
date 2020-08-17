@@ -42,4 +42,4 @@ To control the backlift:
 
 To control the Ridgeback only the x velocity and the yaw are specified. For example to move forward and turn left:
 
-`rostopic pub -r 1 /cmd_vel geometry_msgs/Twist '[1, 0, 0]' '[0, 0, 1]`
+`rostopic pub -r 1 /cmd_vel geometry_msgs/Twist '[1, 0, 0]' '[0, 0, 1]'`
