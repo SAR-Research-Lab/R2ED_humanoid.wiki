@@ -36,6 +36,10 @@ To control the neck:
 
 `rostopic pub /neck/joint_position_controller/command -1 std_msgs/Float64 -- '0.2'`
 
+To control the backlift:
+
+`rostopic pub /backlift/joint_position_controller/command -1 std_msgs/Float64 -- '-0.2'`
+
 To control the Ridgeback only the x velocity and the yaw are specified. For example to move forward and turn left:
 
-`rostopic pub -r 1 /cmd_vel geometry_msgs/Twist '[1, 0, 0]' '[0, 0, 1]'
+`rostopic pub -r 1 /cmd_vel geometry_msgs/Twist '[1, 0, 0]' '[0, 0, 1]`
