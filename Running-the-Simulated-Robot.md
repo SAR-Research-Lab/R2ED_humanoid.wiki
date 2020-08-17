@@ -1,3 +1,5 @@
+The humanoid can be simulated in a couple of configurations using a specific launch file. The two primary configurations are a stationary body with arms and a full mobile humanoid. The ROS controller topics are named as fittingly as possible. After launching the simulation look over the topics: `rostopic -list`.
+
 **Be sure you have completed the simulation installation steps**
 # To run the simulation using MoveIt!:
 
@@ -13,7 +15,14 @@ There is also an example python script called moveit_test.py in simulation/grasp
 
 This will launch gazebo and the joint group position controller which will allow you to control the joint states individually by publishing a message to this topic: /arm/joint_group_position_controller/command
 
-To test this out on the command line execute this command:
+To control the left arm publish a topic to the /arm/joint_group_position_controller:
 `rostopic pub /arm/joint_group_position_controller/command std_msgs/Float64MultiArray '{data: [1,1,1,1,1,1]}' --once`
 
 This will set all the joints to 1 radian
+
+ # To run the full humanoid simulation in Gazebo:
+
+`roslaunch grasping_sim full_humanoid_gazebo.launch`
+
+To control the right arm:
+`rostopic pub /right_arm/joint_group_position_controller/command std_msgs/Float64MultiArray '{data: [0,-1,0.2,-0.2,0.5,0.5]}' --once`
