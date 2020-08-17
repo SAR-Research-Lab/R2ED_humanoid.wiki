@@ -1,4 +1,4 @@
-The humanoid can be simulated in a couple of configurations using a specific launch file. The two primary configurations are a stationary body with arms and a full mobile humanoid. The ROS controller topics are named as fittingly as possible. After launching the simulation look over the topics: `rostopic -list`.
+The humanoid can be simulated in a couple of configurations using a specific launch file. The two primary configurations are a stationary body with arms or a full mobile humanoid. The ROS controller topics are named as fittingly as possible. After launching the simulation as shown below look over the topics: `rostopic -list`.
 
 **Be sure you have completed the simulation installation steps**
 # To run the simulation using MoveIt!:
@@ -25,4 +25,17 @@ This will set all the joints to 1 radian
 `roslaunch grasping_sim full_humanoid_gazebo.launch`
 
 To control the right arm:
+
 `rostopic pub /right_arm/joint_group_position_controller/command std_msgs/Float64MultiArray '{data: [0,-1,0.2,-0.2,0.5,0.5]}' --once`
+
+To control the right SDH:
+
+`rostopic pub /right_hand/joint_group_position_controller/command std_msgs/Float64MultiArray '{data:[0.1, -0.6, 0.2, 0.1, -0.6, 0.2, -0.6, 0.2]}' --once`
+
+To control the neck:
+
+`rostopic pub /neck/joint_position_controller/command -1 std_msgs/Float64 -- '0.2'`
+
+To control the Ridgeback only the x velocity and the yaw are specified. For example to move forward and turn left:
+
+`rostopic pub -r 1 /cmd_vel geometry_msgs/Twist '[1, 0, 0]' '[0, 0, 1]'
