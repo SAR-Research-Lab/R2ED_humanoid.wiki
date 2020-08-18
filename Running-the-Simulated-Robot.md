@@ -21,6 +21,11 @@ To control the left arm publish a topic to the /arm/joint_group_position_control
 This will set all the joints to 1 radian
 
  # To run the full humanoid simulation in Gazebo:
+Install the Clearpath Ridgeback ROS packages if you haven't done so yet:
+
+`sudo apt-get install ros-kinetic-ridgeback-simulator ros-kinetic-ridgeback-desktop`
+
+To launch the full robot in Gazebo:
 
 `roslaunch grasping_sim full_humanoid_gazebo.launch`
 
