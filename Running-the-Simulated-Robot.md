@@ -25,6 +25,10 @@ Install the Clearpath Ridgeback ROS packages if you haven't done so yet:
 
 `sudo apt-get install ros-kinetic-ridgeback-simulator ros-kinetic-ridgeback-desktop`
 
+Or for Melodic:
+
+`sudo apt-get install ros-melodic-ridgeback-simulator ros-melodic-ridgeback-desktop`
+
 To launch the full robot in Gazebo:
 
 `roslaunch grasping_sim full_humanoid_gazebo.launch`
