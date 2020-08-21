@@ -1,4 +1,4 @@
-The humanoid can be simulated in a couple of configurations using a specific launch file. The two primary configurations are a stationary body with arms or a full mobile humanoid. The ROS controller topics are named as fittingly as possible. After launching the simulation as shown below look over the topics: `rostopic -list`.
+The humanoid can be simulated in a couple of configurations using a specific launch file. The two primary configurations are a stationary body with arms or a full mobile humanoid. The ROS controller topics are named as fittingly as possible. After launching the simulation as shown below look over the topics: `rostopic list`.
 
 **Be sure you have completed the simulation installation steps**
 # To run the simulation using MoveIt!:
