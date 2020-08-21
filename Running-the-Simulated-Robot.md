@@ -55,3 +55,7 @@ To control the Ridgeback only the x velocity and the yaw are specified. For exam
 
 The Ridgeback's laser scan data can be viwed by:
 `rostopic echo /front/scan`
+
+# To run just the Ridgeback in Gazebo
+
+`roslaunch grasping_sim ridgeback_only.launch`
