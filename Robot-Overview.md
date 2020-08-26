@@ -31,4 +31,4 @@ Install URDF tutorial if not already installed:
 
 Display robot urdf:
 
-`roslaunch urdf_tutorial display.launch model:='$(find grasping_sim)/urdf/full_robot.urdf.xacro`
+`roslaunch urdf_tutorial display.launch model:='$(find grasping_sim)/urdf/full_robot.urdf.xacro'
