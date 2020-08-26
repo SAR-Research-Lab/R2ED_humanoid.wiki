@@ -22,6 +22,7 @@ The fully formed Humanoid involves a large number of joints. To gain a better un
 <a href="https://github.com/SAR-Research-Lab/humanoid/wiki/images/Humanoid-TF-FrameTree.png">
 <img src="https://github.com/SAR-Research-Lab/humanoid/wiki/images/Humanoid-FrameTree-Thumbnail.jpg" width="200"/>
 </a>
+
 To see the humanoid robot and the joints in Rviz install the urdf tutorial and then display the urdf.
 Install URDF tutorial if not already installed:
 `sudo apt-get install ros-melodic-urdf-tutorial`
