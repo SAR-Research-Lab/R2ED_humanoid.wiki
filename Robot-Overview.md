@@ -24,7 +24,11 @@ The fully formed Humanoid involves a large number of joints. To gain a better un
 </a>
 
 To see the humanoid robot and the joints in Rviz install the urdf tutorial and then display the urdf.
+
 Install URDF tutorial if not already installed:
+
 `sudo apt-get install ros-melodic-urdf-tutorial`
+
 Display robot urdf:
-`roslaunch urdf_tutorial display.launch model:='$(find grasping_sim)/urdf/full_robot.urdf.xacro'
+
+`roslaunch urdf_tutorial display.launch model:='$(find grasping_sim)/urdf/full_robot.urdf.xacro`
