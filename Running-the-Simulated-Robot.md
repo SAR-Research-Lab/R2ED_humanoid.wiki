@@ -20,7 +20,7 @@ To control the left arm publish a topic to the /arm/joint_group_position_control
 
 This will set all the joints to 1 radian
 
-# To run a stationary body with two arms:
+# To run a stationary body with two arms in Gazebo:
 
 `roslaunch grasping_sim two_arm_control.launch`
 
