@@ -20,6 +20,14 @@ To control the left arm publish a topic to the /arm/joint_group_position_control
 
 This will set all the joints to 1 radian
 
+# To run a stationary body with two arms:
+
+`roslaunch grasping_sim two_arm_control.launch`
+
+And moving the left arm:
+
+`rostopic pub /arm/joint_group_position_controller/command std_msgs/Float64MultiArray '{data: [0, 1, 0.2, 0.2, -0.5, -0.5]}' --once`
+
  # To run the full humanoid simulation in Gazebo:
 Install the Clearpath Ridgeback ROS packages if you haven't done so yet:
 
