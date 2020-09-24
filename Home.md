@@ -1,4 +1,5 @@
 # Welcome to the humanoid wiki!
+![](https://github.com/SAR-Research-Lab/humanoid/wiki/images/Humanoid-Gazebo-1.png)
 * [[Robot Overview|Robot-Overview]]
 * [Installation - pre-made image](https://github.com/SAR-Research-Lab/humanoid/wiki/Installation-docker)
 * [Installation - setting up own environment](https://github.com/SAR-Research-Lab/humanoid/wiki/Installation)
