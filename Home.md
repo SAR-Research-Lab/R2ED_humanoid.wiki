@@ -1,6 +1,7 @@
 # Welcome to the humanoid wiki!
 * [[Robot Overview|Robot-Overview]]
-* [Installation](https://github.com/SAR-Research-Lab/humanoid/wiki/Installation)
+* [Installation - pre-made image](https://github.com/SAR-Research-Lab/humanoid/wiki/Installation-docker)
+* [Installation - setting up own environment](https://github.com/SAR-Research-Lab/humanoid/wiki/Installation)
 * [Running the Simulated Robot](https://github.com/SAR-Research-Lab/humanoid/wiki/Running-the-Simulated-Robot)
 
 # For University of Michigan - Dearborn purposes
