@@ -28,5 +28,7 @@ $ roslaunch grasping_sim one_arm_joint_control.launch
 Some Gazebo models for creating worlds are in these files. Download and extract then add them to Gazebo.
 
 [3DGEMS furniture ](../GazeboModels/furniture.tar.gz)
+
 [3DGEMS electronics ](../GazeboModels/electronics.tar.gz)
+
 [3DGEMS miscellaneous ](../GazeboModels/miscellaneous.tar.gz)
