@@ -23,3 +23,8 @@ $ cd ~/catkin_ws
 $ source devel/setup.bash
 $ roslaunch grasping_sim one_arm_joint_control.launch
 ```
+
+# Gazebo 3D Models
+Some Gazebo models for creating worlds are in these files. Download and extract then add them to Gazebo.
+
+[3DGEMS furniture ](../GazeboModels/furniture.tar.gz)
