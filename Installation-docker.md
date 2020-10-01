@@ -1,0 +1,1 @@
+docker run -p 6080:80 --shm-size=5096m ubuntu18-sdh-ridgeback:1.0
