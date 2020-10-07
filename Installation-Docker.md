@@ -1,0 +1,25 @@
+The Humanoid simulation is available as a Docker image which contains the Github project files and allows Gazebo and Rvis to be run in an isolated environment. The Dockerhub repository is [Sarlabdearborn](https://hub.docker.com/u/sarlabdearborn) under humanoid.
+
+# To Run the Docker Image:
+
+Install Docker following the instructions at [Dockerhub Installations](https://docs.docker.com/get-started/).
+
+Download the desired Humanoid image from [Sarlabdearborn Dockerhub](https://hub.docker.com/u/sarlabdearborn)
+
+Run the image. The command will be along the lines of:
+
+`docker run -p 6080:80 --shm-size=5096m sarlabdearborn/humanoid`
+
+Open a browser window and visit the URL: http://127.0.0.1:6080/
+
+Click on the "Connect" button.
+
+There should be a Ubuntu 18 Desktop shown.
+
+Open a terminal window under System Tools -> LXTerminal
+
+The Humanoid workspace is in the catkin_ws directory and the Wiki instructions for running the simulation can be followed.
+
+For example, to launch the full robot:
+
+`roslaunch grasping_sim full_humanoid_gazebo.launch`
