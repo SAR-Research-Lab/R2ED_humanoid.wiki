@@ -41,9 +41,17 @@ To launch the full robot in Gazebo:
 
 `roslaunch grasping_sim full_humanoid_gazebo.launch`
 
+To control the left arm:
+
+`rostopic pub /arm/joint_group_position_controller/command std_msgs/Float64MultiArray '{data: [1, 1, -1, 1, 1, 1]}' --once`
+
 To control the right arm:
 
 `rostopic pub /right_arm/joint_group_position_controller/command std_msgs/Float64MultiArray '{data: [0,-1,0.2,-0.2,0.5,0.5]}' --once`
+
+To control the left SDH:
+
+`rostopic pub /left_hand/joint_group_position_controller/command std_msgs/Float64MultiArray '{data:[0.1, -0.6, 0.2, 0.1, -0.6, 0.2, -0.6, 0.2]}' --once`
 
 To control the right SDH:
 
