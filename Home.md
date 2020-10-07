@@ -1,5 +1,5 @@
 # Welcome to the humanoid wiki!
-![Gazebo Humanoid Simulation](https://github.com/SAR-Research-Lab/humanoid/wiki/images/Humanoid-Gazebo-1.png)
+[[https://github.com/SAR-Research-Lab/humanoid/wiki/images/Humanoid-Gazebo-1.png | height = 300px]]
 ![Gazebo Video](https://github.com/SAR-Research-Lab/humanoid/wiki/videos/Humanoid-FairlaneLab-ApprochTable.gif)
 
 * [[Robot Overview|Robot-Overview]]
