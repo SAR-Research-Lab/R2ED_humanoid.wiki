@@ -25,7 +25,8 @@ $ roslaunch grasping_sim one_arm_joint_control.launch
 ```
 
 # Gazebo 3D Models
-Some Gazebo models for creating worlds are in these files. Download and extract then add them to Gazebo.
+Gazebo can use models that are placed in the ~/.gazebo/models directory. Check to see what's there. 
+One source for models is the 3DGEMS project which are linked below. Download and extract to your models directory.
 
 [3DGEMS furniture ](https://github.com/SAR-Research-Lab/humanoid/wiki/GazeboModels/furniture.tar.gz)
 
