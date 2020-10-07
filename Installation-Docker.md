@@ -2,13 +2,13 @@ The Humanoid simulation is available as a Docker image which contains the Github
 
 # To Run the Docker Image:
 
-Install Docker following the instructions at [Dockerhub Installations](https://docs.docker.com/get-started/).
+Install Docker following the instructions at [Dockerhub Setup](https://docs.docker.com/get-started/).
 
-Download the desired Humanoid image from [Sarlabdearborn Dockerhub](https://hub.docker.com/u/sarlabdearborn)
+Download the desired Humanoid image from [Sarlabdearborn Dockerhub](https://hub.docker.com/u/sarlabdearborn) in the humanoid repository.
 
 Run the image. The command will be along the lines of:
 
-`docker run -p 6080:80 --shm-size=5096m sarlabdearborn/humanoid`
+`docker run -p 6080:80 --shm-size=512m sarlabdearborn/humanoid`
 
 Open a browser window and visit the URL: http://127.0.0.1:6080/
 
