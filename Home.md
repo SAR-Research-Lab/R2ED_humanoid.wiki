@@ -1,7 +1,7 @@
 # Welcome to the humanoid wiki!
-![Video of Humanoid](https://github.com/SAR-Research-Lab/humanoid/wiki/images/Humanoid-Gazebo-1.png)
+![Gazebo Humanoid Simulation](https://github.com/SAR-Research-Lab/humanoid/wiki/images/Humanoid-Gazebo-1.png)
+![Gazebo Video](https://github.com/SAR-Research-Lab/humanoid/wiki/videos/Humanoid-FairlaneLab-ApprochTable.gif)
 
-(https://github.com/SAR-Research-Lab/humanoid/wiki/videos/Humanoid-FairlaneLab-ApprochTable.mp4)
 * [[Robot Overview|Robot-Overview]]
 * [Installation - Using Docker](https://github.com/SAR-Research-Lab/humanoid/wiki/Installation-docker)
 * [Installation - setting up own environment](https://github.com/SAR-Research-Lab/humanoid/wiki/Installation)
