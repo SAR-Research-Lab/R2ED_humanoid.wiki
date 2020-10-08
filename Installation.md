@@ -24,6 +24,15 @@ $ source devel/setup.bash
 $ roslaunch grasping_sim one_arm_joint_control.launch
 ```
 
+# Docker Image Creation
+The ROS project can be saved to a Docker image that will allow it to be run in a virtualized computing environment.
+
+In the catkin workspace there is a Dockerfile that contains the commands to build the image:
+
+`docker build -t yourname/humanoid:full_gazebo .`
+
+The built image can be saved and run later using Docker.
+
 # Gazebo 3D Models
 Gazebo can use models that are placed in the ~/.gazebo/models directory. Check to see what's there. 
 One source for models is the 3DGEMS project which are linked below. Download and extract to your models directory.
