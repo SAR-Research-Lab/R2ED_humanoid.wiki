@@ -2,7 +2,7 @@
 [[https://github.com/SAR-Research-Lab/humanoid/wiki/images/Humanoid-Gazebo-1.png | height = 300px]]
 ![Gazebo Video](https://github.com/SAR-Research-Lab/humanoid/wiki/videos/Humanoid-FairlaneLab-ApprochTable.gif)
 
-The University of Michigan - Dearborn College of Engineering humanoid robot is developed by Prof. Samir Rawashdeh, Bruce Blum, and Aaron Cofield. This fully mobile life sized robot is funded by the NSF with the goal of providing the university community a robotics resource to explore the movement, sensor perception, and interaction in common human environments. The torso is configured with arms and hand from Schunk and a omnidirectional mobile platform from Clearpath Robotics. The simulated humanoid can be seen in this [Gazebo video](https://github.com/SAR-Research-Lab/humanoid/wiki/videos/Humanoid-FairlaneLab-ApprochTable.mp4).
+The University of Michigan - Dearborn College of Engineering humanoid robot is developed by Prof. Samir Rawashdeh, Bruce Blum, and Aaron Cofield. This fully mobile life sized robot is funded by the NSF with the goal of providing the university community a robotics resource to explore the movement, sensor perception, and interaction in common human environments. The torso is configured with arms and hands from Schunk and a omnidirectional mobile platform from Clearpath Robotics. The simulated humanoid can be seen in this [Gazebo video](https://github.com/SAR-Research-Lab/humanoid/wiki/videos/Humanoid-FairlaneLab-ApprochTable.mp4).
 
 * [[Robot Overview|Robot-Overview]]
 * [Installation - Using Docker](https://github.com/SAR-Research-Lab/humanoid/wiki/Installation-docker)
