@@ -6,7 +6,7 @@ Install Docker following the instructions at [Dockerhub Setup](https://docs.dock
 
 Download the desired Humanoid image from [Sarlabdearborn Dockerhub](https://hub.docker.com/u/sarlabdearborn) in the humanoid repository. For example, download the sarlabdearborn/humanoid:full_gazebo image.
 
-Run the image. The command will be along the lines of:
+To run the image the command will be along the lines of:
 
 `docker run -p 6080:80 --shm-size=512m sarlabdearborn/humanoid:full_gazebo`
 
