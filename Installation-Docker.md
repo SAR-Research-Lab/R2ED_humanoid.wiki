@@ -4,7 +4,7 @@ The Humanoid simulation is available as a Docker image which contains the Github
 
 Install Docker following the instructions at [Dockerhub Setup](https://docs.docker.com/get-started/).
 
-Download the desired Humanoid image from [Sarlabdearborn Dockerhub](https://hub.docker.com/u/sarlabdearborn) in the humanoid repository. For example, the sarlabdearborn/humanoid:full_gazebo.
+Download the desired Humanoid image from [Sarlabdearborn Dockerhub](https://hub.docker.com/u/sarlabdearborn) in the humanoid repository. For example, download the sarlabdearborn/humanoid:full_gazebo image.
 
 Run the image. The command will be along the lines of:
 
