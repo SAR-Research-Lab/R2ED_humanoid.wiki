@@ -31,7 +31,7 @@ In the catkin workspace there is a Dockerfile that contains the commands to buil
 
 `docker build -t sarlabdearborn/humanoid:your_name .`
 
-The built image can be saved and run later using Docker.
+The built image can be saved and run later using Docker. See [[Docker Installation|Installation-Docker]]
 
 # Gazebo 3D Models
 Gazebo can use models that are placed in the ~/.gazebo/models directory. Check to see what's there. 
