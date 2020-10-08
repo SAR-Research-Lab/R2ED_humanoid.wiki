@@ -27,7 +27,7 @@ $ roslaunch grasping_sim one_arm_joint_control.launch
 # Docker Image Creation
 The ROS project can be saved to a Docker image that will allow it to be run in a virtualized computing environment.
 
-In the catkin workspace there is a Dockerfile that contains the commands to build the image:
+In the catkin workspace there is a Dockerfile in the src/humanoid directory that contains the commands to build the image:
 
 `docker build -t sarlabdearborn/humanoid:your_name .`
 
