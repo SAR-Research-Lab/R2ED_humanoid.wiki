@@ -12,9 +12,7 @@ Run the image. The command will be along the lines of:
 
 Open a browser window and visit the URL: http://127.0.0.1:6080/
 
-Click on the "Connect" button.
-
-There should be a Ubuntu 18 Desktop shown.
+There should be a Ubuntu 18 Desktop shown. If not click on the "Connect" button.
 
 Open a terminal window under System Tools -> LXTerminal
 
