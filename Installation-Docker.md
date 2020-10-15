@@ -21,3 +21,7 @@ The Humanoid workspace is in the catkin_ws directory and the Wiki instructions f
 For example, to launch the full robot:
 
 `roslaunch grasping_sim full_humanoid_gazebo.launch`
+
+# To Build a Docker Image:
+
+`docker build -t sarlabdearborn/humanoid:full_gazebo .`
