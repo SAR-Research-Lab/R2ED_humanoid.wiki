@@ -1,4 +1,4 @@
-The Humanoid simulation is available as a Docker image which contains the Github project files and allows Gazebo and Rvis to be run in an isolated environment. The Dockerhub repository is [Sarlabdearborn](https://hub.docker.com/u/sarlabdearborn) under humanoid.
+The Humanoid simulation is available as a Docker image which contains the Github project files and allows Gazebo and Rviz to be run in an isolated environment. The Dockerhub repository is [Sarlabdearborn](https://hub.docker.com/u/sarlabdearborn) under humanoid.
 
 # To Run the Docker Image:
 
