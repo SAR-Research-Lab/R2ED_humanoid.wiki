@@ -75,3 +75,14 @@ The Ridgeback's laser scan data can be viwed by:
 # To run just the Ridgeback in Gazebo
 
 `roslaunch grasping_sim ridgeback_only.launch`
+
+# Robot in Rviz
+
+To see the humanoid in Rviz:
+
+`rosrun rviz rviz`
+
+Once Rviz is running click on the "Add" button in the lower left of the window.
+A "Create Visualization" window should open. Select the "RobotModel" in the "rviz" section. Click "OK" to put the humanoid in Rviz.
+In the Rviz main window, change the "Fixed Frame" to "base_link" in the "Global Options" section of "Display."
+The robot should now be shown.
