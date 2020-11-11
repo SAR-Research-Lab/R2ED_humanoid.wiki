@@ -16,6 +16,12 @@ There should be a Ubuntu 18 Desktop shown. If not click on the "Connect" button.
 
 Open a terminal window under System Tools -> LXTerminal
 
+Update and upgrade installed packages:
+
+`sudo apt update`
+
+`sudo apt upgrade`
+
 The Humanoid workspace is in the catkin_ws directory and the Wiki instructions for running the simulation can be followed.
 
 For example, to launch the full robot:
