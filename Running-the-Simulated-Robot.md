@@ -9,6 +9,11 @@ Or to launch the full robot with MoveIt! setup for a arm:
 
 `roslaunch right_arm_full_moveit_config demo.launch rviz_tutorial:=true`
 
+To setup MoveIt! for your own specific needs you can use the Setup Assistant and follow the guide at
+[MoveIt! Setup Assistant](http://docs.ros.org/en/melodic/api/moveit_tutorials/html/doc/setup_assistant/setup_assistant_tutorial.html):
+
+`roslaunch moveit_setup_assistant setup_assistant.launch`
+
 Control the robot using MoveIt through rviz. This will generate collision-free paths for the arm from its current state to a goal state of the end effector, you will not have control over each individual joint.
 
 There is also an example python script called moveit_test.py in simulation/grasping_sim/src that shows how moveit can be controlled programmatically. 
