@@ -5,6 +5,10 @@ The humanoid can be simulated in a couple of configurations using a specific lau
 
 `$ roslaunch grasping_sim one_arm_joint_control.launch`
 
+Or to launch the full robot with MoveIt! setup for a arm:
+
+`roslaunch right_arm_full_moveit_config demo.launch rviz_tutorial:=true`
+
 Control the robot using MoveIt through rviz. This will generate collision-free paths for the arm from its current state to a goal state of the end effector, you will not have control over each individual joint.
 
 There is also an example python script called moveit_test.py in simulation/grasping_sim/src that shows how moveit can be controlled programmatically. 
