@@ -87,7 +87,9 @@ The Ridgeback's laser scan data can be viwed by:
 
 # Robot in Rviz
 
-To see the humanoid in Rviz:
+To see the humanoid in Rviz first open a new terminal window and from the project directory source the setup.bash and then run rviz:
+
+`source dev/setup.bash`
 
 `rosrun rviz rviz`
 
