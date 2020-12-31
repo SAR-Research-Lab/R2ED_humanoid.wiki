@@ -4,10 +4,9 @@
 
 Supported by the National Science Foundation (NSF Award#1726524), the University of Michigan - Dearborn has acquired a humanoid robot, which we named R2ED (Robot for Research and Education at Dearborn). The goal of the project and this repository is to support research and education initiatives within our institution and provide resources to the broader robotics community. The torso is configured with arms and hands from Schunk and an omnidirectional mobile platform from Clearpath Robotics. 
 
-The simulated R2ED can be seen in this [Gazebo video](https://github.com/SAR-Research-Lab/humanoid/wiki/videos/Humanoid-FairlaneLab-ApprochTable.mp4). A short video of using the software to run the simulated robot in [Gazebo and Rviz](https://github.com/SAR-Research-Lab/humanoid/wiki/videos/Humanoid_Demo-2020-11-17.mp4) showing how to send commands and use MoveIt! in Rviz.
+This repository includes a Gazebo model and simulation of R2ED, which can be seen in this [Gazebo video](https://github.com/SAR-Research-Lab/humanoid/wiki/videos/Humanoid-FairlaneLab-ApprochTable.mp4). A short video of using the software to run the simulated robot in [Gazebo and Rviz](https://github.com/SAR-Research-Lab/humanoid/wiki/videos/Humanoid_Demo-2020-11-17.mp4) showing how to send commands and use MoveIt! in Rviz.
 
-  is developed by Prof. Samir Rawashdeh, 
-StudentsBruce Blum, and Aaron Cofield.
+The NSF award involves a large number of faculty and student investigators. This repository was developed by students Bruce Blum and Aaron Cofield, advised by Prof. Samir Rawashdeh.
 
 * [[Robot Overview|Robot-Overview]]
 * [Installation - Using Docker](https://github.com/SAR-Research-Lab/humanoid/wiki/Installation-docker)
