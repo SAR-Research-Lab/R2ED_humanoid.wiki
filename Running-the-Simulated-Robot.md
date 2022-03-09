@@ -1,4 +1,6 @@
 The humanoid can be simulated in a couple of configurations using a specific launch file. The two primary configurations are a stationary body with arms and a full mobile humanoid. Just the Ridgeback mobile platform can also be simulated. The ROS controller topics are named as fittingly as possible. After launching the simulation as shown below look over the topics: `rostopic list`. The two applications used in simulating the humanoid are Gazebo and Rviz. Gazebo can construct a world for the robot to exist in and Rviz can show how the robot perceives the world through its sensors. The MoveIt! plugin for Rviz provides motion planning and collision detection.
+Demo video of Humanoid simulation
+[Gazebo video](https://github.com/SAR-Research-Lab/humanoid/wiki/videos/Humanoid_Demo-2020-11-17.mp4)
 
 **Be sure you have completed the simulation installation steps**
 # To run the simulation using MoveIt!:
